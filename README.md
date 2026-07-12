@@ -109,7 +109,6 @@ A real-time platform for vehicle plate tracking and notifications. Designed to d
 ## 📫 Reach Me
 
 * 📧 **Email:** [cibucristi1@gmail.com](mailto:cibucristi1@gmail.com)
-* 📷 **Instagram:** @cristiancibuu
 
 ---
 
