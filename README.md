@@ -23,7 +23,7 @@ The UI system made for Exact, Expo's new framework. It has the buttons, forms, m
 
 <br>
 
-<a href="https://www.manobra.es/"><img src="media/cover-manobra.webp" width="100%" alt="Manobra"></a>
+<a href="https://www.manobra.es/"><img src="media/manobra-site.webp" width="100%" alt="Manobra"></a>
 
 ### Manobra
 
@@ -43,7 +43,7 @@ A coding companion for VS Code. It tracks your sessions, reminds you to take bre
 
 ## On hold
 
-<img src="media/cover-plateping.webp" width="100%" alt="PlatePing">
+<img src="media/plateping-wide.webp" width="100%" alt="PlatePing">
 
 ### PlatePing
 
