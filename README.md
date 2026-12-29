@@ -1,117 +1,55 @@
-![Banner GitHub Profile Cristian Cibu](media/banner.png)
+<img src="media/banner.webp" width="100%" alt="Building the future.">
 
-# Hi there 👋
+# Hi, I'm Cristian 👋
 
-I'm **Cristian**, a full-stack developer based in **Valencia, Spain 🇪🇸**.
+I build things from **Valencia, Spain** 🇪🇸: web platforms, mobile apps, developer tools and the odd game.
 
-I enjoy building software that solves real problems, whether it's a web platform, a mobile app, or a developer tool. I'm always exploring new technologies and pushing myself to learn something new. As I like to say:
+I care more about what gets built than what it's built with. I bring the idea and the details, and I work with AI agents like Claude Code to get&nbsp;it&nbsp;made.
 
-<p align="left">
-  <img src="media/theresearch.svg" alt="The Research is never done." />
-</p>
+## What I'm maintaining
 
-## 🚀 Tech Stack
+<a href="https://cristiancibu.github.io/lightspeed/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/lightspeed-still.webp">
+    <img src="media/lightspeed.webp" width="100%" alt="Lightspeed: the UI system made for Exact">
+  </picture>
+</a>
 
-**Languages**
+### Lightspeed
 
-<p align="left">
-  <img src="media/javascript.svg" width="48" alt="JavaScript" />
-  <img src="media/typescript.svg" width="48" alt="TypeScript" />
-</p>
+The UI system made for Exact, Expo's new framework. It has the buttons, forms, menus and whole screens an app needs, and your coding agent already knows how to&nbsp;use&nbsp;them.
 
-**Frontend**
-<p align="left">
-  <img src="media/angular.svg" width="48" alt="Angular" />
-  <img src="media/react.svg" width="48" alt="React" />
-  <img src="media/vue.svg" width="48" alt="Vue" />
-  <img src="media/ionic.svg" width="48" alt="Ionic" />
-  <img src="media/tailwind-css.svg" width="48" alt="Tailwind CSS" />
-  <img src="media/sass.svg" width="48" alt="Sass" />
-</p>
+**[Website](https://cristiancibu.github.io/lightspeed/)** &nbsp;·&nbsp; **[Code](https://github.com/cristiancibu/lightspeed)** &nbsp;·&nbsp; **[Discord](https://discord.gg/wMwtY6nMa2)**
 
-**Mobile**
+<br>
 
-<p align="left">
-  <img src="media/react-native.svg" width="48" alt="React Native" />
-  <img src="media/expo.svg" width="48" alt="Expo" />
-</p>
+<a href="https://marketplace.visualstudio.com/items?itemName=cristiancibu.devcoach"><img src="media/cover-devcoach.webp" width="100%" alt="DevCoach"></a>
 
-**Backend**
+### DevCoach
 
-<p align="left">
-  <img src="media/nestjs.svg" width="48" alt="NestJS" />
-  <img src="media/graphql.svg" width="48" alt="GraphQL" />
-  <img src="media/typeorm.svg" width="48" alt="TypeORM" />
-</p>
+A coding companion for VS Code. It tracks your sessions, reminds you to take breaks and helps you build&nbsp;healthier&nbsp;habits.
 
-**DevOps & Tools**
+**[Install it](https://marketplace.visualstudio.com/items?itemName=cristiancibu.devcoach)** &nbsp;·&nbsp; **[Code](https://github.com/cristiancibu/devcoach)**
 
-<p align="left">
-  <img src="media/docker.svg" width="48" alt="Docker" />
-  <img src="media/postgresql.svg" width="48" alt="PostgreSQL" />
-  <img src="media/git.svg" width="48" alt="Git" />
-</p>
+## Things I've made
 
-## 💡 What I'm Interested In
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/cover-manobra.webp" width="100%" alt="Manobra">
+      <h3>Manobra</h3>
+      <p>A construction marketplace where workers, companies and clients find each other, talk and run their projects in&nbsp;one&nbsp;place.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/cover-plateping.webp" width="100%" alt="PlatePing">
+      <h3>PlatePing</h3>
+      <p>Follow a licence plate and get a notification on your phone the&nbsp;moment it's&nbsp;detected.</p>
+    </td>
+  </tr>
+</table>
 
-* 🌐 Web Development
-* 📱 Mobile App Development
-* 🎮 Game Development
-* 🔬 Research & Experimentation
-* 🧠 Developer Productivity
+## Say hi
 
-## 🛠 Projects
+Got an idea, or want to build something together? Write to me at **[cibucristi1@gmail.com](mailto:cibucristi1@gmail.com)**.
 
-<p align="left">
-  <img src="media/manobra_logo_v5.png" width="120" alt="Manobra Logo" />
-</p>
-
-A construction marketplace that connects workers, companies, and clients in one platform. It includes authentication, real-time messaging, project management, reviews, and role-based access.
-
-<p align="left">
-  <img src="media/angular.svg" width="28" alt="Angular" />
-  <img src="media/nestjs.svg" width="28" alt="NestJS" />
-  <img src="media/postgresql.svg" width="28" alt="PostgreSQL" />
-  <img src="media/typeorm.svg" width="28" alt="TypeORM" />
-  <img src="media/graphql.svg" width="28" alt="GraphQL" />
-  <img src="media/docker.svg" width="28" alt="Docker" />
-</p>
-
----
-
-<p align="left">
-  <img src="media/DevCoach.png" width="120" alt="DevCoach Logo" />
-</p>
-
-A VS Code extension that acts as your coding companion. It tracks your coding sessions, helps you build healthier programming habits, and provides productivity insights with real-time reminders.
-
-<p align="left">
-  <img src="media/typescript.svg" width="28" alt="TypeScript" />
-</p>
-
----
-
-<p align="left">
-  <img src="media/plateping official logo.png" width="120" alt="PlatePing Logo" />
-</p>
-A real-time platform for vehicle plate tracking and notifications. Designed to detect and alert users about specific license plates with fast backend processing and mobile-first notifications.
-
-<p align="left">
-  <img src="media/react.svg" width="28" alt="React" />
-  <img src="media/react-native.svg" width="28" alt="React Native" />
-  <img src="media/nestjs.svg" width="28" alt="NestJS" />
-  <img src="media/postgresql.svg" width="28" alt="PostgreSQL" />
-</p>
-
-
----
-
-## 📫 Reach Me
-
-* 📧 **Email:** [cibucristi1@gmail.com](mailto:cibucristi1@gmail.com)
-
----
-
-## ☕ Not So Fun Fact
-
-I have a habit of turning random ideas into projects at 2 AM. Some stay experiments, some become products, but I always end up learning something new.
+<sub>☕ Not so fun fact: I turn random ideas into projects at 2 AM. Some stay experiments, some become products, and I always learn&nbsp;something&nbsp;new.</sub>
