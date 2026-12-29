@@ -23,6 +23,16 @@ The UI system made for Exact, Expo's new framework. It has the buttons, forms, m
 
 <br>
 
+<a href="https://www.manobra.es/"><img src="media/cover-manobra.webp" width="100%" alt="Manobra"></a>
+
+### Manobra
+
+A construction marketplace for Spain, where workers, companies and clients find each other, talk and run their projects in&nbsp;one&nbsp;place.
+
+**[Visit manobra.es](https://www.manobra.es/)**
+
+<br>
+
 <a href="https://marketplace.visualstudio.com/items?itemName=cristiancibu.devcoach"><img src="media/cover-devcoach.webp" width="100%" alt="DevCoach"></a>
 
 ### DevCoach
@@ -31,23 +41,13 @@ A coding companion for VS Code. It tracks your sessions, reminds you to take bre
 
 **[Install it](https://marketplace.visualstudio.com/items?itemName=cristiancibu.devcoach)** &nbsp;·&nbsp; **[Code](https://github.com/cristiancibu/devcoach)**
 
-## Things I've made
+## On hold
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.manobra.es/"><img src="media/cover-manobra.webp" width="100%" alt="Manobra"></a>
-      <h3>Manobra</h3>
-      <p>A construction marketplace where workers, companies and clients find each other, talk and run their projects in&nbsp;one&nbsp;place.</p>
-      <p><a href="https://www.manobra.es/"><b>Visit manobra.es</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="media/cover-plateping.webp" width="100%" alt="PlatePing">
-      <h3>PlatePing</h3>
-      <p>Follow a licence plate and get a notification on your phone the&nbsp;moment it's&nbsp;detected.</p>
-    </td>
-  </tr>
-</table>
+<img src="media/cover-plateping.webp" width="100%" alt="PlatePing">
+
+### PlatePing
+
+Follow a licence plate and get a notification on your phone the&nbsp;moment it's&nbsp;detected. It's paused for now, and I plan to come back&nbsp;to&nbsp;it.
 
 ## Say hi
 
