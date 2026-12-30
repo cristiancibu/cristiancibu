@@ -2,7 +2,7 @@
 
 # Hi, I'm Cristian 👋
 
-I build things from **Valencia, Spain** 🇪🇸: web platforms, mobile apps, developer tools and the odd game.
+I build things from **Valencia, Spain** 🇪🇸: web platforms, mobile apps, developer tools and experiments with AI agents.
 
 I care more about what gets built than what it's built with. I bring the idea and the details, and I work with AI agents like Claude Code to get&nbsp;it&nbsp;made.
 
@@ -40,14 +40,6 @@ A construction marketplace for Spain, where workers, companies and clients find 
 A coding companion for VS Code. It tracks your sessions, reminds you to take breaks and helps you build&nbsp;healthier&nbsp;habits.
 
 **[Install it](https://marketplace.visualstudio.com/items?itemName=cristiancibu.devcoach)** &nbsp;·&nbsp; **[Code](https://github.com/cristiancibu/devcoach)**
-
-## On hold
-
-<img src="media/plateping-wide.webp" width="100%" alt="PlatePing">
-
-### PlatePing
-
-Follow a licence plate and get a notification on your phone the&nbsp;moment it's&nbsp;detected. It's paused for now, and I plan to come back&nbsp;to&nbsp;it.
 
 ## Say hi
 
